@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfólio de Ayanda Cecilia Vilanculos, estudante de Informática com foco em design, web e multimédia."
+  />
+  <title>Ayanda Cecilia Vilanculos | Portfólio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#home" aria-label="Ir para a secção inicial">
+      <span class="brand-mark">A</span>
+      <span class="brand-copy">
+        <strong>Ayanda Cecilia</strong>
+        <small>Portfólio Académico</small>
+      </span>
+    </a>
+
+    <nav class="site-nav" aria-label="Navegação principal">
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#competencias">Competências</a></li>
+        <li><a href="#projectos">Projectos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy reveal">
+        <p class="section-kicker">Portfólio 2026</p>
+        <h1 class="hero-title">
+          <span id="typedName"></span><span class="typing-cursor" aria-hidden="true"></span>
+        </h1>
+        <p class="hero-role">Portfólio académico com foco em clareza, método e presença visual.</p>
+        <p class="hero-description">
+          Portfólio académico com atenção à clareza visual, bases web consistentes e trabalhos
+          multimédia desenvolvidos com método e identidade própria.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projectos">Ver Projectos</a>
+          <a class="button button-secondary" href="#contacto">Contactar</a>
+        </div>
+
+        <div class="hero-meta">
+          <article>
+            <span>Foco</span>
+            <strong>Web e Multimédia</strong>
+          </article>
+          <article>
+            <span>Base</span>
+            <strong>Informática</strong>
+          </article>
+          <article>
+            <span>Estilo</span>
+            <strong>Limpo e moderno</strong>
+          </article>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal delay-1">
+        <div class="portrait-shell">
+          <div class="portrait-accent"></div>
+          <img src="assets/Fotoperfil.jpg" alt="Foto de Ayanda Cecilia Vilanculos" />
+        </div>
+        <div class="hero-note">
+          <span class="hero-note-label">Perfil académico</span>
+          </div>
+      </div>
+    </section>
+
+    <section class="about section" id="sobre">
+      <div class="section-heading reveal">
+        <p class="section-kicker">Sobre</p>
+        <h2>Perfil académico, criativo e humano</h2>
+        <p>
+          Uma apresentação clara da identidade, formação e interesses da Ayanda, com linguagem visual
+          sóbria e contemporânea.
+        </p>
+      </div>
+
+      <div class="about-layout">
+        <article class="about-photo-card reveal">
+          <div class="about-photo-frame">
+            <img src="assets/Fotoperfil.jpg" alt="Retrato estilizado de Ayanda Cecilia Vilanculos" />
+          </div>
+          <p class="about-slogan">“Informática, criatividade e clareza.”</p>
+        </article>
+
+        <div class="about-copy reveal delay-1">
+          <h3>Um percurso entre informática e expressão criativa</h3>
+          <p>
+            Ayanda Cecilia Vilanculos é estudante de Informática, interessada em desenvolvimento web,
+            design gráfico, multimédia e modelação 3D. Procura criar trabalhos claros, consistentes e
+            bem estruturados, unindo técnica, organização e sensibilidade visual.
+          </p>
+
+          <div class="about-cards">
+            <article class="about-card">
+              <span>Nome</span>
+              <strong>Ayanda Cecilia Vilanculos</strong>
+            </article>
+            <article class="about-card">
+              <span>Formação</span>
+              <strong>Licenciatura em Informática</strong>
+            </article>
+            <article class="about-card">
+              <span>Universidade</span>
+              <strong>Universidade Técnica Diogo Eugénio Guilande</strong>
+            </article>
+            <article class="about-card">
+              <span>Email</span>
+              <strong>ayandaceciliavilanculos@gmail.com</strong>
+            </article>
+            <article class="about-card">
+              <span>Localização</span>
+              <strong>Matola, Moçambique</strong>
+            </article>
+            <article class="about-card">
+              <span>Interesses</span>
+              <strong>Design, programação web, edição multimédia e Blender</strong>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills section" id="competencias">
+      <div class="section-heading reveal">
+        <p class="section-kicker">Competências</p>
+        <h2>Ferramentas e áreas de domínio em evolução</h2>
+        <p>
+          Competências em crescimento, apresentadas com clareza e alinhadas com a evolução técnica e
+          criativa da Ayanda.
+        </p>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-card reveal" style="--skill-tone: #6f7450;">
+          <div class="skill-topline">
+            <span class="skill-icon"><i class="fa-brands fa-html5"></i></span>
+            <span class="skill-value">90%</span>
+          </div>
+          <h3>HTML</h3>
+          <p>Estruturas semânticas bem organizadas para páginas claras, acessíveis e fáceis de evoluir.</p>
+          <div class="skill-progress">
+            <span class="skill-progress-fill" data-level="90%"></span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal delay-1" style="--skill-tone: #94845f;">
+          <div class="skill-topline">
+            <span class="skill-icon"><i class="fa-brands fa-css3-alt"></i></span>
+            <span class="skill-value">86%</span>
+          </div>
+          <h3>CSS</h3>
+          <p>Criação de interfaces responsivas, elegantes e consistentes com atenção ao detalhe visual.</p>
+          <div class="skill-progress">
+            <span class="skill-progress-fill" data-level="86%"></span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal delay-2" style="--skill-tone: #4f5940;">
+          <div class="skill-topline">
+            <span class="skill-icon"><i class="fa-brands fa-js"></i></span>
+            <span class="skill-value">78%</span>
+          </div>
+          <h3>JavaScript</h3>
+          <p>Interações funcionais e comportamentos dinâmicos para melhorar a experiência do utilizador.</p>
+          <div class="skill-progress">
+            <span class="skill-progress-fill" data-level="78%"></span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal" style="--skill-tone: #7f7c64;">
+          <div class="skill-topline">
+            <span class="skill-icon"><i class="fa-solid fa-cube"></i></span>
+            <span class="skill-value">74%</span>
+          </div>
+          <h3>Blender</h3>
+          <p>Modelação e apresentação de objectos 3D com atenção a materiais, forma e composição.</p>
+          <div class="skill-progress">
+            <span class="skill-progress-fill" data-level="74%"></span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal delay-1" style="--skill-tone: #2e3128;">
+          <div class="skill-topline">
+            <span class="skill-icon"><i class="fa-solid fa-pen-ruler"></i></span>
+            <span class="skill-value">82%</span>
+          </div>
+          <h3>Photoshop</h3>
+          <p>Composição gráfica, cartazes e materiais visuais com hierarquia, contraste e refinamento.</p>
+          <div class="skill-progress">
+            <span class="skill-progress-fill" data-level="82%"></span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="projects section" id="projectos">
+      <div class="section-heading reveal">
+        <p class="section-kicker">Projectos</p>
+        <h2>Trabalhos em destaque</h2>
+        <p>
+          Uma selecção curta e objectiva para destacar design gráfico, modelação 3D e produção multimédia.
+        </p>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card project-card--blender-showcase reveal delay-1">
+          <div class="project-showcase-copy">
+            <p class="project-tag project-showcase-eyebrow">Showcase 3D</p>
+            <h3>Modelação 3D em Blender</h3>
+            <p class="project-showcase-tool">Blender, materiais, iluminação e apresentação GLB interactiva</p>
+            <p class="project-showcase-description">
+              Peça pensada para exploração directa no portfólio, com palco 3D dedicado, navegação fluida
+              em desktop e mobile e atenção à leitura da forma, da luz e dos materiais.
+            </p>
+          </div>
+
+          <div class="project-showcase-stage" data-model-stage>
+            <div class="model-shell" data-model-shell aria-busy="false">
+              <div class="model-placeholder">
+                <strong data-model-placeholder-title>Showcase 3D em destaque</strong>
+                <span data-model-placeholder-text>
+                  O modelo será carregado apenas quando esta secção entrar em vista.
+                </span>
+              </div>
+
+              <model-viewer
+                class="model-viewer"
+                data-model-src="assets/modelo.glb"
+                alt="Modelo 3D criado em Blender"
+                camera-controls
+                touch-action="pan-y"
+                interaction-prompt="none"
+                loading="lazy"
+                shadow-intensity="0.85"
+                exposure="1.08"
+              >
+                <div class="model-fallback" slot="poster">
+                  <p>Visualização 3D indisponível neste momento.</p>
+                </div>
+              </model-viewer>
+            </div>
+
+            <p class="model-status" data-model-status aria-live="polite">
+              O showcase 3D será activado quando entrar no ecrã.
+            </p>
+            <a class="project-showcase-link" href="assets/modelo.glb" target="_blank" rel="noopener">
+              Abrir ficheiro GLB em separado
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-media poster-media">
+            <img src="assets/cartaz.jpg" alt="Cartaz publicitário desenvolvido por Ayanda Cecilia Vilanculos" />
+          </div>
+          <div class="project-content">
+            <p class="project-tag">Design Gráfico</p>
+            <h3>Cartaz Publicitário</h3>
+            <p>
+              Cartaz académico construído com foco em impacto visual, composição equilibrada e leitura clara.
+            </p>
+            <a class="project-link" href="assets/cartaz.jpg" target="_blank" rel="noopener">Ver cartaz</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal delay-2">
+          <div class="project-media render-media">
+            <img
+              src="assets/imagem-renderizada.jpg"
+              alt="Imagem renderizada da porta 3D criada no Blender"
+            />
+          </div>
+          <div class="project-content">
+            <p class="project-tag">Renderização Blender</p>
+            <h3>Imagem Renderizada — Porta 3D</h3>
+            <p>
+              Imagem final do projecto da porta 3D, com destaque para materiais, iluminação, sombras e
+              composição.
+            </p>
+            <a class="project-link" href="assets/imagem-renderizada.jpg" target="_blank" rel="noopener">
+              Ver imagem
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact section" id="contacto">
+      <div class="section-heading reveal">
+        <p class="section-kicker">Contacto</p>
+        <h2>Vamos conversar</h2>
+        <p>Use o formulário para entrar em contacto de forma simples, clara e organizada.</p>
+      </div>
+
+      <div class="contact-layout">
+        <aside class="contact-panel reveal">
+          <h3>Contacto directo</h3>
+          <p>
+            Disponível para partilhar ideias, colaborar em trabalhos académicos e conversar sobre web,
+            design e multimédia.
+          </p>
+          <a href="mailto:ayandaceciliavilanculos@gmail.com">
+            <i class="fa-solid fa-envelope"></i>
+            <span>ayandaceciliavilanculos@gmail.com</span>
+          </a>
+          <div class="contact-highlight">
+            <span>Localização</span>
+            <strong>Matola, Moçambique</strong>
+          </div>
+        </aside>
+
+        <form class="contact-form reveal delay-1" id="contactForm" novalidate>
+          <div class="form-grid">
+            <label class="field">
+              <span>Nome</span>
+              <input type="text" id="name" name="name" placeholder="O seu nome" />
+            </label>
+
+            <label class="field">
+              <span>Email</span>
+              <input type="email" id="email" name="email" placeholder="email@exemplo.com" />
+            </label>
+          </div>
+
+          <label class="field">
+            <span>Assunto</span>
+            <input type="text" id="subject" name="subject" placeholder="Assunto da mensagem" />
+          </label>
+
+          <label class="field">
+            <span>Mensagem</span>
+            <textarea id="message" name="message" placeholder="Escreva a sua mensagem..."></textarea>
+          </label>
+
+          <div class="form-actions">
+            <button class="button button-primary" type="submit">Enviar</button>
+            <button class="button button-secondary" type="reset">Limpar</button>
+          </div>
+
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Ayanda Cecilia Vilanculos | © Copyright 2026. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
